@@ -1,0 +1,21 @@
+# La vereda de Mica
+
+> Portfolio web interactivo de Micaela Svatzky para el examen final de Programación Multimedial IV de UMAI. El recorrido presenta seis proyectos en carteleras de una vereda de Buenos Aires.
+
+## Portfolio
+
+- [La vereda de Mica](https://vereda-portfolio.vercel.app/): recorrido por los proyectos con flechas, scroll o desplazamiento táctil. El cielo acompaña el clima y el horario de Buenos Aires.
+- [Repositorio de VEREDA](https://github.com/micaelasvatzky/vereda): código del portfolio y documentación del proceso.
+
+## Proyectos
+
+- [Pegatina](https://pegatina-app.vercel.app/): marketplace de stickers de ilustradores argentinos independientes.
+- [DevPath](https://devpath-2025.vercel.app/): plataforma para aprender programación con contenidos estructurados.
+- [Studio 3 Ecommerce](https://prog3-tp4-ecommerce.vercel.app/): tienda de mockups y plantillas para un estudio de diseño, con API propia.
+- [Rick & Morty](https://rickandmortyapp2025.vercel.app/): personajes y episodios de Rick and Morty, desde una API pública.
+- [Popcorn.js](https://popcornjs.vercel.app/): catálogo interactivo de películas con información de una API externa.
+- [Recetukis](https://recetukis.vercel.app/): explorador de recetas con datos de una API externa.
+
+## Optional
+
+- [Créditos](https://vereda-portfolio.vercel.app/creditos/): fuentes y atribuciones del portfolio.
