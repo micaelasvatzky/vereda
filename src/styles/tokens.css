@@ -200,6 +200,10 @@ html[data-momento='dia'][data-tiempo='tormenta'] {
 }
 @media (max-width: 767px) {
   :root {
+    --clima-tamano: 0.8125rem;
+    --clima-ciudad-tamano: var(--clima-tamano);
+    --clima-rotulo-espacio: 0.3rem 0.55rem;
+    --clima-rotulo-separacion: 0.15rem;
     --astro-x: 78%;
     --astro-y: 14%;
     --sol-x: 84%;
