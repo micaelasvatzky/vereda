@@ -114,13 +114,17 @@ const franjaVereda = `url(${RUTAS_CAPAS.vereda})`;
     </div>
 
     <Caminante />
-    <p class="instrucciones-recorrido">{BIENVENIDA.instrucciones}</p>
+    <div class="ayudas-recorrido">
+      <p class="instrucciones-recorrido">
+        <span class="instrucciones-escritorio">{BIENVENIDA.instrucciones}</span>
+        <span class="instrucciones-mobile" hidden>{BIENVENIDA.instruccionesMobile}</span>
+      </p>
+      <ClimaCiudad />
+    </div>
 
   </div>
 </div>
 
-
-<ClimaCiudad />
 
 <style>
   /*
@@ -312,6 +316,26 @@ const franjaVereda = `url(${RUTAS_CAPAS.vereda})`;
 
   .instrucciones-lista { display: none; }
 
+  @media (max-width: 767px) {
+    .ayudas-recorrido {
+      position: absolute;
+      bottom: var(--recorrido-ayuda-borde);
+      inset-inline: var(--bienvenida-margen);
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: var(--recorrido-ayuda-separacion-mobile);
+    }
 
+    .instrucciones-recorrido {
+      position: static;
+      transform: none;
+      width: auto;
+      max-width: none;
+    }
 
+    .instrucciones-escritorio { display: none; }
+    .instrucciones-mobile { display: inline; }
+  }
 </style>

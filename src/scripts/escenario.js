@@ -68,7 +68,8 @@ class Escenario {
     const ancho = window.innerWidth;
 
     this.escala = calcularEscala();
-    this.margenInicio = ancho <= ESCENA.anchoMobile ? ESCENA.margenInicioMobile : ESCENA.margen;
+    const mobile = ancho <= ESCENA.anchoMobile;
+    this.margenInicio = mobile ? ESCENA.margenInicioMobile : ESCENA.margen;
     // Sólo se lee al medir/rotar la pantalla, nunca durante la caminata.
     const estilo = getComputedStyle(document.documentElement);
     this.modoLista = estilo.getPropertyValue('--vista-lista').trim() === '1';
@@ -93,11 +94,12 @@ class Escenario {
       Math.max(ESCENA.carteleraAncho * this.escala, ESCENA.carteleraAnchoMin),
       (this.anchoVisible - 2 * this.margenCartel) / this.ampliacionCartel,
     );
+    if (mobile) this.anchoCartel *= ESCENA.carteleraEscalaMobile;
     this.ajusteVerticalCartel = 0;
     if (!this.modoLista) {
       const pieInformacion = Math.max(
         document.querySelector('[data-informacion]')?.getBoundingClientRect().bottom ?? 0,
-        document.querySelector('[data-clima]')?.getBoundingClientRect().bottom ?? 0,
+        mobile ? 0 : (document.querySelector('[data-clima]')?.getBoundingClientRect().bottom ?? 0),
       );
       const altoCartel = this.anchoCartel / CARTEL.proporcion;
       const elevacion = parseFloat(estilo.getPropertyValue('--cartel-activo-elevacion')) || 0;

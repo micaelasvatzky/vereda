@@ -96,7 +96,7 @@
   --nubes-opacidad: 0;
   --clima-ancho: 21rem;
   --clima-tamano: var(--bienvenida-instrucciones);
-  --clima-mobile-arriba: 8.5rem;
+  --recorrido-ayuda-separacion-mobile: 0.75rem;
   --astro-ancho: clamp(95px, 12vw, 170px);
   --astro-x: 70%;
   --astro-y: 8%;

@@ -43,11 +43,9 @@ import { CIUDAD } from '../config.js';
   }
   @media (max-width: 767px) {
     .clima-ciudad {
-      top: var(--clima-mobile-arriba);
-      left: var(--bienvenida-margen);
-      right: auto;
-      max-width: calc(100% - 2 * var(--bienvenida-margen));
-      text-align: left;
+      position: static;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
   }
 </style>

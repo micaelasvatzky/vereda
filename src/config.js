@@ -21,6 +21,7 @@ export const BIENVENIDA = {
   },
   especialidad: 'Diseño y desarrollo web · Front end',
   instrucciones: 'Caminá con las flechas ← → o hacé scroll',
+  instruccionesMobile: 'Caminá haciendo scroll',
   instruccionesLista: 'Explorá los proyectos y abrí sus webs o repositorios.',
 };
 
@@ -62,6 +63,7 @@ export const ESCENA = {
   carteleraAncho: 359,
   /** Mínimo en pantalla para que el texto no se achique en celulares bajos. */
   carteleraAnchoMin: 250,
+  carteleraEscalaMobile: 0.9,
   /** Cuánto scroll vertical hace falta por px de mundo. >1 = más lento. */
   ritmo: 1,
   /** Velocidad con flechas sostenidas, en px de mundo de referencia por segundo. */
